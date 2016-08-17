@@ -1,7 +1,7 @@
 Compilation steps:
 
 1. install android NDK r10e from http://dl.google.com/android/repository/android-ndk-r10e-linux-x86_64.zip
-1. extract NDK and set environment variable ANDROID_NDK to point to the extracted NDK directory
+1. extract NDK and set and export environment variable ANDROID_NDK to point to the extracted NDK directory
 1. install required build tools (for ubuntu: sudo apt-get install build-essential)
 1. install required jpeg dev lib: sudo apt-get install libopenjpeg-dev
 1. clone this repo
