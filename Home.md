@@ -7,10 +7,12 @@ Compilation steps for ubuntu linux:
 1. clone this repo
 1. cd to cloned repo
 1. git submodule update --init --recursive
+1. cd to ffmpeg directory
 1. git checkout release/3.0
 1. git remote add skye https://github.com/skyebook/FFmpeg.git
 1. git fetch skye
 1. git cherry-pick adbbf0b8cae1351c984aca6968c39fbb10ea5830
+1. cd to repository root directory
 1. ./init_update_libs.sh
 1. ./android_build.sh
 1. copy ffmpeg executable from build/armeabi-v7a/bin/ffmpeg
